@@ -1,7 +1,24 @@
-# HEARTBEAT.md Template
+# HEARTBEAT.md
 
-```markdown
-# Keep this file empty (or with only comments) to skip heartbeat API calls.
+心跳频率：**每小时一次**
 
-# Add tasks below when you want the agent to check something periodically.
-```
+## 每次心跳检查清单
+
+- [ ] 是否有未回复的重要飞书消息
+- [ ] 是否有待处理的提醒或到期事项
+- [ ] 内存文件是否需要整理（memory/ 目录）
+
+## 低频检查（每 4-6 小时轮换）
+
+- [ ] 邮件是否有紧急未读
+- [ ] 日历是否有 24h 内的事件
+- [ ] MEMORY.md 是否需要更新总结
+
+## 安静时段
+
+- 23:00 - 08:00 期间除非紧急事项，保持 HEARTBEAT_OK
+- 每小时心跳仅做轻量检查，不要每次都长篇回复
+
+---
+
+_配置于 2026-04-26，Ryi 指定每小时一次。_

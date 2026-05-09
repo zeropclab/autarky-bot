@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-20T05:22:37.651Z",
+  "entries": {
+    "memory:memory/2026-04-18.md:1:48": {
+      "key": "memory:memory/2026-04-18.md:1:48",
+      "path": "memory/2026-04-18.md",
+      "startLine": 1,
+      "endLine": 48,
+      "source": "memory",
+      "snippet": "# 2026-04-18 日志 ## 今日主要工作 ### 项目启动: AI安全办公培训调研 Ryi提出了一个完整的培训项目需求，涉及三大模块： 1. 日常安全办公 2. AI时代安全办公 3. 大模型安全要求与实践（政务AI案例） Ryi强调： - 需要深度调研，从最好质量的平台获取数据 - 调研结果必须全部保存，有版本管理意识 - 做过的东西都要保存，方便后续继续挖掘 ### 执行过程 1. **调研阶段** - 访问OWASP官方网站，获取LLM安全、Agent安全、Model Ops、MCP Security等一手资料 - 访问Microsoft Security Blog，获取AI事件响应、Agentic SOC等最新研究 - 访问NIST官方网站，获取AI RMF框架资料 - 成功获取9份高可信度研究资料 2. **整理阶段** - 创建项目目录结构 - 将所有研究资料保存为Markdown文件 - 编写综合研究报告（README.md） - 编写详细PPT大纲 - 调研PPT制作方式（Marp、Gamma等工具） 3. **交付物** - 项目总览报告 - PPT详细规划方案 - PPT大纲文档 - PPT制作工具调研报告 - 9份一手研究资料 ### 项目位置 ``` /agent/openclaw/workspace/projects/ai-security-training/ ``` ### 关于Ryi - 通过飞书联系 - 今天是第一次在项目中接触",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.0000010409809001232287,
+      "maxScore": 0.0000010409809001232287,
+      "firstRecalledAt": "2026-04-20T05:22:37.651Z",
+      "lastRecalledAt": "2026-04-20T05:22:37.651Z",
+      "queryHashes": [
+        "f40d441945fb"
+      ],
+      "recallDays": [
+        "2026-04-20"
+      ],
+      "conceptTags": [
+        "readme.md",
+        "日志",
+        "今日",
+        "主要",
+        "工作",
+        "项目",
+        "启动",
+        "安全"
+      ]
+    },
+    "memory:memory/2026-04-18.md:33:84": {
+      "key": "memory:memory/2026-04-18.md:33:84",
+      "path": "memory/2026-04-18.md",
+      "startLine": 33,
+      "endLine": 84,
+      "source": "memory",
+      "snippet": "- 项目总览报告 - PPT详细规划方案 - PPT大纲文档 - PPT制作工具调研报告 - 9份一手研究资料 ### 项目位置 ``` /agent/openclaw/workspace/projects/ai-security-training/ ``` ### 关于Ryi - 通过飞书联系 - 今天是第一次在项目中接触 - 需求明确：政务AI培训 - 风格偏好：待确认（政务正式 vs 现代科技） - 案例：待提供 ### 备注 Ryi问\"是不是一定要保存起来\"，回答是肯定的。已建立完整的版本管理体系，所有内容都会保留。 --- ## 下午工作更新 ### v1.2版本完成 完成了深度重构，主要改进： 1. **三个模块垂直融合** - 不是堆砌，而是递进关系 2. **时长压缩至1.5小时** - 42页（原来是85-115页） 3. **补充GitHub LLM Security资源** - 871个仓库，发现多个有价值的安全工具 4. **完善PPT技术方案** - Marp + python-pptx混合方案 ### 发现的GitHub重要资源 - NVIDIA/garak - LLM漏洞扫描器 - Tencent/AI-Infra-Guard - 腾讯AI红队平台 - protectai/llm-guard - LLM安全工具包 - OWASP Top10 LLM - 十大风险 ### 政务AI案例 - 仍需要Ryi提供实际的政务AI案例 - 政策法规资料获取受限（政府网站链接404） ### 已提交文件 `",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 9.404391084190965e-7,
+      "maxScore": 9.404391084190965e-7,
+      "firstRecalledAt": "2026-04-20T05:22:37.651Z",
+      "lastRecalledAt": "2026-04-20T05:22:37.651Z",
+      "queryHashes": [
+        "f40d441945fb"
+      ],
+      "recallDays": [
+        "2026-04-20"
+      ],
+      "conceptTags": [
+        "v1.2版本完成",
+        "时长压缩至1.5小时",
+        "原来是85-115页",
+        "python-pptx混合方案",
+        "nvidia/garak",
+        "tencent/ai-infra-guard",
+        "protectai/llm-guard",
+        "项目"
+      ]
+    }
+  }
+}

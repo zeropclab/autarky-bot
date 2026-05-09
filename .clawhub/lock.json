@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "web-search": {
+      "version": "1.0.0",
+      "installedAt": 1776747597538
+    },
+    "readwise": {
+      "version": "1.0.0",
+      "installedAt": 1776747694744
+    }
+  }
+}

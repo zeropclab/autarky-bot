@@ -1,0 +1,1 @@
+{"type":"memory.recall.recorded","timestamp":"2026-04-20T05:22:37.651Z","query":"agent 协作 记忆 任务 长期","resultCount":2,"results":[{"path":"memory/2026-04-18.md","startLine":1,"endLine":48,"score":0.0000010409809001232287},{"path":"memory/2026-04-18.md","startLine":33,"endLine":84,"score":9.404391084190965e-7}]}
