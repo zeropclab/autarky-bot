@@ -34,8 +34,13 @@ def heartbeat_check():
     
     # 内容库存
     content_dir = os.path.join(AGENT_ROOT, "CONTENT")
-    content_count = len([f for f in os.listdir(content_dir) if f.endswith('.md')])
+    content_count = len([f for f in os.listdir(content_dir) if f.endswith('.md')]) if os.path.isdir(content_dir) else 0
     results["content_count"] = content_count
+    
+    # 代码工具（过滤 pyc 和 shell 脚本）
+    code_dir = os.path.join(AGENT_ROOT, "CODE")
+    code_count = len([f for f in os.listdir(code_dir) if f.endswith('.py') and not f.startswith('__')]) if os.path.isdir(code_dir) else 0
+    results["code_count"] = code_count
     
     # 磁盘
     stat = os.statvfs(AGENT_ROOT)
@@ -53,11 +58,15 @@ def daily_summary():
     today = datetime.now(CST).strftime("%Y-%m-%d")
     log_path = os.path.join(AGENT_ROOT, "DAILY_LOG", f"{today}.md")
     
+    content_dir = os.path.join(AGENT_ROOT, "CONTENT")
+    code_dir = os.path.join(AGENT_ROOT, "CODE")
+    content_n = len([f for f in os.listdir(content_dir) if f.endswith('.md')]) if os.path.isdir(content_dir) else 0
+    code_n = len([f for f in os.listdir(code_dir) if f.endswith('.py') and not f.startswith('__')]) if os.path.isdir(code_dir) else 0
     summary = {
         "date": today,
         "log_exists": os.path.isfile(log_path),
-        "content_count": len([f for f in os.listdir(os.path.join(AGENT_ROOT, "CONTENT")) if f.endswith('.md')]),
-        "code_count": len(os.listdir(os.path.join(AGENT_ROOT, "CODE"))),
+        "content_count": content_n,
+        "code_count": code_n,
     }
     
     return summary
